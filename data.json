@@ -1,0 +1,32 @@
+{
+  "markets": [
+    {
+      "id": "terminal",
+      "name": "Terminal Market (Super)",
+      "image": "http://googleusercontent.com/image_collection/image_retrieval/1889402252148893257_0",
+      "highlights": "Wholesale hub featuring bulk produce vendors and seafood stalls.",
+      "category": "Wholesale"
+    },
+    {
+      "id": "central",
+      "name": "Central Market (Tienda Mayor)",
+      "image": "heritage.png",
+      "highlights": "Heritage shops selling native textiles, hablon, and local handicrafts.",
+      "category": "Heritage"
+    },
+    {
+      "id": "jaro",
+      "name": "Jaro Big Market",
+      "image": "mega-market",
+      "highlights": "Two-level facility with 547 kiosks and 840+ vendor stalls for diverse goods.",
+      "category": "Modern"
+    },
+    {
+      "id": "lapaz",
+      "name": "La Paz Public Market",
+      "image": "food.png",
+      "highlights": "₱100M rehabbed food court stalls featuring Batchoy and local coffee vendors.",
+      "category": "Food"
+    }
+  ]
+}

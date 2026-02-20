@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Merkado Iloilo | Heritage Modernized</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MERKADO ILOILO</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="terminal.html">Terminal</a>
+            <a href="central.html">Central</a>
+            <a href="jaro.html">Jaro</a>
+            <a href="lapaz.html">La Paz</a>
+        </nav>
+        <input type="text" id="searchInput" placeholder="Search markets, vendors, or facilities...">
+    </header>
+
+    <main class="container">
+        <section class="hero-card">
+            <img src="market.jpg" alt="Modern Iloilo Markets" class="hero-img">
+            <div class="content-block">
+                <span class="badge">Citywide Initiative</span>
+                <h2>The Renaissance of Ilonggo Trade</h2>
+                <p>Iloilo City's public markets are undergoing a historic ₱1 billion+ collective redevelopment. This initiative transforms traditional spaces into clean, sustainable, and highly accessible commercial hubs while honoring their role as cultural landmarks. From solar-powered lighting to enhanced vendor zones, the new markets represent the future of urban commerce in Western Visayas.</p>
+            </div>
+        </section>
+        <div class="filter-container">
+    <button class="filter-btn active" data-category="all">All Markets</button>
+    <button class="filter-btn" data-category="Food">Food & Stalls</button>
+    <button class="filter-btn" data-category="Heritage">Heritage & Shops</button>
+    <button class="filter-btn" data-category="Wholesale">Wholesale Hubs</button>
+    <button class="filter-btn" data-category="Modern">Modern Mega-Markets</button>
+</div>
+        <div id="market-list" class="market-grid">
+            </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Merkado Iloilo | 3-Tier Layer Architecture | AWS Amplify Hosting</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

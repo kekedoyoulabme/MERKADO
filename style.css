@@ -1,0 +1,118 @@
+:root {
+    --iloilo-blue: #004a99;
+    --iloilo-gold: #ffd700;
+    --text-dark: #1a1a1a;
+    --glass: rgba(255, 255, 255, 0.95);
+    --shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+body { font-family: 'Inter', system-ui, sans-serif; margin: 0; background: #f0f2f5; color: var(--text-dark); line-height: 1.6; }
+
+/* Presentation Layer: Premium Header */
+header {
+    background: linear-gradient(135deg, var(--iloilo-blue), #002d5f);
+    color: white;
+    padding: 3rem 1rem;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+nav { margin-bottom: 2rem; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+nav a { color: white; text-decoration: none; font-weight: 500; padding: 5px 15px; border-radius: 20px; transition: 0.3s; border: 1px solid transparent; }
+nav a:hover { background: rgba(255,255,255,0.1); border-color: var(--iloilo-gold); }
+
+#searchInput {
+    padding: 12px 25px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 30px;
+    border: none;
+    font-size: 1rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.filter-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: var(--iloilo-blue);
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background: var(--iloilo-blue);
+    color: white;
+}
+
+/* UI Components: Layouts */
+.container { max-width: 1100px; margin: auto; padding: 20px; }
+
+.hero-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow);
+    margin-bottom: 40px;
+}
+
+.hero-img { width: 100%; height: 450px; object-fit: cover; }
+
+.content-block { padding: 40px; }
+
+/* Application Layer: Dynamic Grid */
+.market-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px; 
+}
+
+.market-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.market-card:hover { transform: translateY(-10px); box-shadow: var(--shadow); }
+
+.card-img { width: 100%; height: 220px; object-fit: cover; }
+
+.card-body { padding: 25px; }
+
+.badge { 
+    background: var(--iloilo-gold); 
+    color: black; 
+    font-size: 0.7rem; 
+    font-weight: 800; 
+    padding: 4px 12px; 
+    border-radius: 50px; 
+    text-transform: uppercase; 
+}
+
+.btn { 
+    display: inline-block; 
+    margin-top: 15px; 
+    color: var(--iloilo-blue); 
+    text-decoration: none; 
+    font-weight: bold; 
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.btn:hover { border-bottom-color: var(--iloilo-blue); }
+
+footer { background: #1a1a1a; color: white; text-align: center; padding: 3rem 1rem; margin-top: 50px; }
